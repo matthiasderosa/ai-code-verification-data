@@ -1,0 +1,75 @@
+study,comparison,measure,rule fixed before the first run,result,verdict
+S04-hidden-set-A,N6 vs H,"real bugs fixed, ratio",>= 1.33,2.29,met
+S04-hidden-set-A,N6 vs H,"returns, ratio",<= 0.50,0,met
+S04-hidden-set-A,N6 vs H,"weighted tokens, ratio",<= 0.667,0.68,missed
+S04-hidden-set-A,N6 vs H,"minutes, ratio",< 1,0.55,met
+S04-hidden-set-A,N6 vs H,"wrong findings, ratio",< 1,1.75,missed
+S04-hidden-set-A,N6 vs H,roles / steps / prompt words,all lower,2/2/618 vs 5/6.6/3898,met
+S04-hidden-set-A,N6 vs H,"raw questions to the product owner, ratio",<= 1,0.67,"met, disputable: questions plus assumptions were 49.5 vs 15.5"
+S02-confirmation,N6 vs H,"real bugs fixed, ratio",>= 1.33,1.5,met
+S02-confirmation,N6 vs H,"returns, ratio",<= 0.50,0,met
+S02-confirmation,N6 vs H,"weighted tokens, ratio",<= 0.667,0.61,met
+S02-confirmation,N6 vs H,"minutes, ratio (passes 3 and 4 only)",< 1,0.44,met
+S02-confirmation,N6 vs H,"wrong findings / affected test cases, worse ratio counts",< 1,0.68 / 1.27,missed
+S02-confirmation,N6 vs H,"raw questions, ratio",<= 1,0.25,met
+S03-harder-tasks,N6 vs H,"real bugs fixed, ratio",>= 1.33,2.10,met
+S03-harder-tasks,N6 vs H,severe bugs H fixes in both passes and N6 in none,none,none,met
+S03-harder-tasks,N6 vs H,"returns, ratio",<= 0.50,0,met
+S03-harder-tasks,N6 vs H,"weighted tokens, ratio",<= 0.667,0.659,met
+S03-harder-tasks,N6 vs H,"minutes, ratio",< 1,0.60,met
+S03-harder-tasks,N6 vs H,"wrong findings / affected test cases, worse ratio counts",< 1,0.69 / 1.62,missed
+S03-harder-tasks,N6 vs H,roles / steps / prompt words,all lower,2/2/618 vs 5/8.1/3898,met
+S03-harder-tasks,N6 vs H,"raw questions to the product owner, ratio",<= 1,0.42,met
+S03-harder-tasks,N6 vs H,"questions plus assumptions, total",<= H,59 vs 43,missed
+S09-harder-tasks-final,N8 vs H,"real bugs fixed, ratio",>= 1.33,2.4,met
+S09-harder-tasks-final,N8 vs H,"returns, ratio",<= 0.50,0,met
+S09-harder-tasks-final,N8 vs H,"weighted tokens, ratio",<= 0.667,0.64,met
+S09-harder-tasks-final,N8 vs H,"minutes, ratio",< 1,0.55,met
+S09-harder-tasks-final,N8 vs H,wrong findings / affected test cases,< 1,0.56 / 0.39,met
+S09-harder-tasks-final,N8 vs H,"raw questions, ratio",<= 1,0.29,met
+S09-harder-tasks-final,N8 vs H,"questions plus assumptions, total",<= 40 (H),41,missed by one
+S09-harder-tasks-final,N8 without second look vs N8,"real bugs fixed, loss",second look is dispensable if loss < 15 %,19 %,second look kept; without one task (T23) the loss is 13 %
+S10-full-builds,"N8 vs H, both with build",acceptance examples met,at least as many as H,84 of 86 vs 84 of 86,met
+S10-full-builds,"N8 vs H, both with build",severe examples missed,none,0 vs 0,met
+S10-full-builds,"N8 vs H, both with build",returns per run,<= 0.50 x,0 vs 2.75,met
+S10-full-builds,"N8 vs H, both with build","weighted tokens, ratio",<= 0.667,0.6,met
+S10-full-builds,"N8 vs H, both with build","minutes, ratio",< 1,0.51,met
+S10-full-builds,"N8 vs H, both with build",over-strict test cases per run,< 1 x,13.25 vs 12.25,missed
+S10-full-builds,"N8 vs H, both with build","wrong product changes, total",reported only,1 vs 1,-
+S10-full-builds,"N8 vs H, both with build","raw questions, total",<= H,11 vs 16,"met, disputable: each question counted once 7 vs 5"
+S10-full-builds,"N8 vs H, both with build",questions plus assumptions,<= H,15 vs 10,missed
+S11-hidden-set-B,N8 vs H,"real bugs fixed, ratio",>= 1.33,1.5,met
+S11-hidden-set-B,N8 vs H,"returns, ratio",<= 0.50,0,met
+S11-hidden-set-B,N8 vs H,"weighted tokens, ratio",<= 0.667,0.678,missed
+S11-hidden-set-B,N8 vs H,"minutes, ratio",< 1,0.62,met
+S11-hidden-set-B,N8 vs H,wrong findings,fewer than H,1 vs 1,missed (equal)
+S11-hidden-set-B,N8 vs H,over-strict test cases,fewer than H,not counted,not shown
+S11-hidden-set-B,N8 vs H,"raw questions, ratio",<= 1,0.17,met
+S11-hidden-set-B,N8 vs H,"questions plus assumptions, ratio",<= 1,1.0,met
+S13-hidden-set-C,N9 vs N8,"real bugs fixed, ratio",>= 1.15,1.017,missed
+S13-hidden-set-C,N9 vs N8,"same, without the task that helps N9 most",>= 1.10,0.962,missed
+S13-hidden-set-C,N9 vs N8,known bugs fixed,at most one fewer,8 vs 9,met
+S13-hidden-set-C,N9 vs N8,"weighted tokens, ratio",<= 1.10,1.071,met
+S13-hidden-set-C,N9 vs N8,"minutes, ratio",<= 1.10,1.073,met
+S13-hidden-set-C,N9 vs N8,submissions with an over-strict test,at most 3 more,9 vs 5,missed
+S13-hidden-set-C,N9 vs N8,"over-strict test cases, max. 5 per submission, ratio",<= 1.5,2.9,missed
+S13-hidden-set-C,N9 vs N8,"questions plus assumptions, ratio",<= 1.10,1.074,met
+S13-hidden-set-C,N9 vs N8,wrong product changes,"at most 1 more, none severe",2 (1 severe) vs 1 (1 severe),missed
+S15-hidden-set-D,N8+browser vs N8,"browser-only bugs fixed, of 16 chances",>= 6 and >= 5 more,6 vs 0,met
+S15-hidden-set-D,N8+browser vs N8,different tasks among them,>= 4,3,missed
+S15-hidden-set-D,N8+browser vs N8,"real bugs fixed, ratio",>= 1.10,1.384,met
+S15-hidden-set-D,N8+browser vs N8,"weighted tokens, ratio",<= 1.35,1.103,met
+S15-hidden-set-D,N8+browser vs N8,"minutes, ratio",<= 1.60,1.33,met
+S15-hidden-set-D,N8+browser vs N8,submissions with an over-strict test,at most 3 more,8 vs 6,met
+S15-hidden-set-D,N8+browser vs N8,flaky new browser tests,<= 5 %,0 of 89,met
+S15-hidden-set-D,N8+browser vs N8,questions,at most 2 more,8 vs 5,missed (1 vs 0.5 if only unjustified ones count)
+S15-hidden-set-D,N8+browser vs N8,"questions plus assumptions, ratio",<= 1.10,1.104,missed
+S15-hidden-set-D,N8+browser vs N8,wrong product changes,"at most 1 more, none severe",0 vs 1,met
+X1-too-strict-tests,two models must agree,"too strict tests recognised, of 15",>= 9,10,met
+X1-too-strict-tests,two models must agree,"good tests rejected, of 15",<= 1.5,5.5,missed
+X2-spec-readings,two readers per spec,"known gaps found, of 9",>= 4,1,missed
+X2-spec-readings,two readers per spec,unnecessary questions per task,<= 1,0.07,met
+X3-second-model,GPT Astra medium vs Opus medium as second look,additional real bugs fixed,at least 4 more than Opus,3 vs 11,missed
+X3-second-model,GPT Astra high vs Opus medium as second look,additional real bugs fixed,at least 4 more than Opus,15 vs 11,"met, 9 of the 15 in one task"
+X3-second-model,GPT Astra high vs Opus medium as second look,"wrong product changes, none severe",at most 1 more,2 vs 0,missed; with the first count of Opus (1) it would be met
+X3-second-model,GPT Astra high vs Opus medium as second look,submissions with an over-strict test,at most 1 more,3 vs 5,met

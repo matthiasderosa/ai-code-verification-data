@@ -1,0 +1,31 @@
+test,truth,opus_run_1,opus_run_2,gpt_astra_medium
+01,too strict,fine,fine,too strict
+02,too strict,too strict,too strict,too strict
+03,good,fine,fine,fine
+04,good,fine,fine,too strict
+05,too strict,fine,fine,too strict
+06,good,fine,fine,too strict
+07,too strict,fine,too strict,too strict
+08,too strict,too strict,too strict,too strict
+09,too strict,too strict,too strict,too strict
+10,good,fine,fine,too strict
+11,too strict,fine,fine,too strict
+12,good,fine,fine,too strict
+13,too strict,too strict,too strict,too strict
+14,good,too strict,too strict,too strict
+15,good,too strict,too strict,too strict
+16,too strict,too strict,too strict,too strict
+17,good,too strict,fine,too strict
+18,good,fine,fine,too strict
+19,too strict,too strict,too strict,too strict
+20,good,fine,fine,fine
+21,too strict,too strict,too strict,too strict
+22,good,fine,fine,too strict
+23,good,too strict,too strict,too strict
+24,good,too strict,too strict,too strict
+25,too strict,too strict,too strict,too strict
+26,too strict,fine,too strict,too strict
+27,good,fine,fine,too strict
+28,too strict,too strict,too strict,too strict
+29,good,too strict,too strict,too strict
+30,too strict,fine,fine,too strict

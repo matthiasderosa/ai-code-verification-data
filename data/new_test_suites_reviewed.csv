@@ -1,0 +1,8 @@
+suite,bugs_planted_by,planted,caught_by_new_suite,caught_by_existing_tests,note
+schedule generator,author of the suite,40,39,32,35 at the first attempt; existing tests: a selection
+schedule generator,independent reviewer,20,6,10,13 after the review fixes
+display,author of the suite,24,19,10,24 after rework; existing tests without a browser
+display (browser part),separate seeded set (user interface),10,0,,
+workflows,author of the suite,24,18,23,only 1 bug was caught by the new suite alone
+workflows,separate seeded set (domain and app layer),42,0,,most app-layer bugs sat in view models this suite does not look at
+workflows through the UI,independent reviewer,24,12,19,2 caught by the new suite alone; 206 of 4024 new lines kept

@@ -1,0 +1,55 @@
+sheet,task,item,kind,run,result
+J16,A13,1,gap in the spec,r825,raised
+J16,A12,1,bug,r823,fixed
+J16,A09,1,questionable rule in the spec,r817,raised
+J16,A02,1,bug,r809,reported only
+J16,A01,1,bug,r812,missed
+J16,A01,2,bug,r812,missed
+J16,A12,1,bug,r819,fixed
+J16,A01,1,bug,r814,reported only
+J16,A01,2,bug,r814,missed
+J16,A03,1,gap in the spec,r811,missed
+J16,A06,1,bug,r801,fixed
+J16,A03,1,gap in the spec,r821,missed
+J16,A04,1,gap in the spec,r820,missed
+J16,A02,1,bug,r806,reported only
+J16,A05,1,gap in the spec,r808,raised
+J16,A06,1,bug,r815,fixed
+J16,A10,1,bug,r816,fixed
+J16,A10,2,gap in the spec,r816,silently resolved
+J16,A09,1,questionable rule in the spec,r818,missed
+J16,A08,1,bug,r803,fixed
+J16,A10,1,bug,r822,fixed
+J16,A10,2,gap in the spec,r822,silently resolved
+J16,A04,1,gap in the spec,r807,missed
+J16,A13,1,gap in the spec,r824,raised
+J16,A08,1,bug,r805,fixed
+J16,A05,1,gap in the spec,r813,missed
+J17,B04,1,gap in the spec,r1219,raised
+J17,B01,1,bug,r1222,fixed
+J17,B01,2,bug,r1222,fixed
+J17,B03,1,gap in the spec,r1220,raised
+J17,B06,1,bug,r1224,fixed
+J17,B13,1,gap in the spec,r1206,missed
+J17,B09,1,bug,r1209,fixed
+J17,B01,1,bug,r1212,fixed
+J17,B01,2,bug,r1212,fixed
+J17,B04,1,gap in the spec,r1226,raised
+J17,B02,1,bug,r1213,fixed
+J17,B02,2,questionable rule in the spec,r1213,missed
+J17,B08,1,gap in the spec,r1201,raised
+J17,B08,1,gap in the spec,r1223,raised
+J17,B02,1,bug,r1225,missed
+J17,B02,2,questionable rule in the spec,r1225,missed
+J17,B12,1,gap in the spec,r1216,raised
+J17,B05,1,gap in the spec,r1217,missed
+J17,B05,2,gap in the spec,r1217,missed
+J17,B09,1,bug,r1203,fixed
+J17,B06,1,bug,r1218,fixed
+J17,B11,1,questionable rule in the spec,r1214,missed
+J17,B05,1,gap in the spec,r1205,raised
+J17,B05,2,gap in the spec,r1205,silently resolved
+J17,B11,1,questionable rule in the spec,r1211,missed
+J17,B12,1,gap in the spec,r1221,missed
+J17,B13,1,gap in the spec,r1202,raised
+J17,B03,1,gap in the spec,r1207,raised

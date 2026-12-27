@@ -1,0 +1,6 @@
+type_of_change,merged_changes,real_defect,flaky_or_overload,environment,process_rule,unclear
+product,28,2,15,22,11,3
+tests,29,1,15,2,9,0
+tooling,8,1,7,1,0,0
+spec,8,0,3,0,3,0
+text only,9,0,4,0,1,0

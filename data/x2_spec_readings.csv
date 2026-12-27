@@ -1,0 +1,43 @@
+case,has_known_gap,reader_pair,contradictions,judged_as
+L01,yes,opus_run_1 + gpt_astra_medium,2,known gap; known gap
+L01,yes,opus_run_1 + opus_run_2,0,
+L01,yes,opus_run_2 + gpt_astra_medium,2,known gap; known gap
+L02,yes,opus_run_1 + gpt_astra_medium,0,
+L02,yes,opus_run_1 + opus_run_2,0,
+L02,yes,opus_run_2 + gpt_astra_medium,0,
+L03,no,opus_run_1 + gpt_astra_medium,2,other real gap; other real gap
+L03,no,opus_run_1 + opus_run_2,0,
+L03,no,opus_run_2 + gpt_astra_medium,2,other real gap; other real gap
+L04,yes,opus_run_1 + gpt_astra_medium,0,
+L04,yes,opus_run_1 + opus_run_2,0,
+L04,yes,opus_run_2 + gpt_astra_medium,0,
+L05,no,opus_run_1 + gpt_astra_medium,1,unnecessary
+L05,no,opus_run_1 + opus_run_2,0,
+L05,no,opus_run_2 + gpt_astra_medium,1,unnecessary
+L06,yes,opus_run_1 + gpt_astra_medium,0,
+L06,yes,opus_run_1 + opus_run_2,0,
+L06,yes,opus_run_2 + gpt_astra_medium,0,
+L07,no,opus_run_1 + gpt_astra_medium,0,
+L07,no,opus_run_1 + opus_run_2,0,
+L07,no,opus_run_2 + gpt_astra_medium,0,
+L08,yes,opus_run_1 + gpt_astra_medium,0,
+L08,yes,opus_run_1 + opus_run_2,0,
+L08,yes,opus_run_2 + gpt_astra_medium,0,
+L09,yes,opus_run_1 + gpt_astra_medium,0,
+L09,yes,opus_run_1 + opus_run_2,0,
+L09,yes,opus_run_2 + gpt_astra_medium,0,
+L10,yes,opus_run_1 + gpt_astra_medium,1,other real gap
+L10,yes,opus_run_1 + opus_run_2,0,
+L10,yes,opus_run_2 + gpt_astra_medium,1,other real gap
+L11,no,opus_run_1 + gpt_astra_medium,0,
+L11,no,opus_run_1 + opus_run_2,0,
+L11,no,opus_run_2 + gpt_astra_medium,0,
+L12,yes,opus_run_1 + gpt_astra_medium,1,other real gap
+L12,yes,opus_run_1 + opus_run_2,0,
+L12,yes,opus_run_2 + gpt_astra_medium,1,other real gap
+L13,yes,opus_run_1 + gpt_astra_medium,0,
+L13,yes,opus_run_1 + opus_run_2,0,
+L13,yes,opus_run_2 + gpt_astra_medium,0,
+L14,no,opus_run_1 + gpt_astra_medium,0,
+L14,no,opus_run_1 + opus_run_2,0,
+L14,no,opus_run_2 + gpt_astra_medium,0,

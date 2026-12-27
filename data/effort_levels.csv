@@ -1,0 +1,22 @@
+study,position,model,effort,runs,bugs_per_task,meaning_of_bugs_per_task,thinking_tokens_per_run,output_tokens_per_run,usd_list_price_per_run
+S05,first look,claude-opus,low,7,3.14,bugs fixed per task in the finished state,7194,31611,2.52
+S05,first look,claude-opus,medium,7,3.07,bugs fixed per task in the finished state,8029,32785,2.61
+S05,first look,claude-opus,high,7,3.29,bugs fixed per task in the finished state,12720,46381,3.47
+S05,first look,claude-sonnet,low,7,2.29,bugs fixed per task in the finished state,7601,22816,0.95
+S05,first look,claude-sonnet,medium,7,2.43,bugs fixed per task in the finished state,10296,28358,1.1
+S05,first look,claude-sonnet,high,7,2.71,bugs fixed per task in the finished state,22030,50406,1.83
+S05,first look,claude-haiku,low,6,0.57,bugs fixed per task in the finished state,7315,17056,0.11
+S05,first look,claude-haiku,medium,7,0.29,bugs fixed per task in the finished state,12686,26822,0.19
+S05,first look,claude-haiku,high,7,1.14,bugs fixed per task in the finished state,27281,51208,0.46
+S06,second look,claude-opus,low,7,4.0,bugs fixed per task in the finished state,6506,22317,1.95
+S06,second look,claude-opus,medium,7,3.93,bugs fixed per task in the finished state,7221,24483,2.06
+S06,second look,claude-opus,high,7,3.86,bugs fixed per task in the finished state,11499,33333,2.58
+S06,second look,claude-sonnet,low,7,3.43,bugs fixed per task in the finished state,7059,15919,0.63
+S06,second look,claude-sonnet,medium,7,3.29,bugs fixed per task in the finished state,12201,25259,0.96
+S06,second look,claude-sonnet,high,7,3.29,bugs fixed per task in the finished state,25120,44389,1.54
+S06,second look,claude-haiku,low,7,3.14,bugs fixed per task in the finished state,4215,11598,0.03
+S06,second look,claude-haiku,medium,7,2.86,bugs fixed per task in the finished state,12385,25049,0.14
+S06,second look,claude-haiku,high,7,3.29,bugs fixed per task in the finished state,26911,45237,0.33
+X3,second look,claude-opus,medium,8,1.38,further bugs fixed per task,10213,27573,2.54
+X3,second look,gpt-6.3-astra,medium,8,0.62,further bugs fixed per task,603,9111,2.04
+X3,second look,gpt-6.3-astra,high,8,1.88,further bugs fixed per task,3413,19813,4.98

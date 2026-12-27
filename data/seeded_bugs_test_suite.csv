@@ -1,0 +1,5 @@
+step,seeded_bugs_caught,seeded_bugs_total
+existing test suite including browser tests,46,60
+plus first selection of new tests,49,60
+plus second selection,51,60
+"plus the last 47 cases and a scripted sweep over the UI (178 new cases in all)",51,60

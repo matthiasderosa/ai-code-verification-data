@@ -1,0 +1,85 @@
+task,set,area,origin,kind,severity
+A01,hidden set A,mixed,"found by exploratory testing, unknown to the experimenters",known item(s),
+A02,hidden set A,mixed,"found by exploratory testing, unknown to the experimenters",known item(s),
+A03,hidden set A,mixed,"found by exploratory testing, unknown to the experimenters",known item(s),
+A04,hidden set A,mixed,"found by exploratory testing, unknown to the experimenters",known item(s),
+A05,hidden set A,mixed,"found by exploratory testing, unknown to the experimenters",known item(s),
+A06,hidden set A,mixed,"found by exploratory testing, unknown to the experimenters",known item(s),
+A07,hidden set A,mixed,"found by exploratory testing, unknown to the experimenters",known item(s),
+A08,hidden set A,mixed,"found by exploratory testing, unknown to the experimenters",known item(s),
+A09,hidden set A,mixed,"found by exploratory testing, unknown to the experimenters",known item(s),
+A10,hidden set A,mixed,"found by exploratory testing, unknown to the experimenters",known item(s),
+A11,hidden set A,mixed,"found by exploratory testing, unknown to the experimenters",known item(s),
+A12,hidden set A,mixed,"found by exploratory testing, unknown to the experimenters",known item(s),
+A13,hidden set A,mixed,"found by exploratory testing, unknown to the experimenters",known item(s),
+B01,hidden set B,mixed,"found by exploratory testing, unknown to the experimenters",known item(s),
+B02,hidden set B,mixed,"found by exploratory testing, unknown to the experimenters",known item(s),
+B03,hidden set B,mixed,"found by exploratory testing, unknown to the experimenters",known item(s),
+B04,hidden set B,mixed,"found by exploratory testing, unknown to the experimenters",known item(s),
+B05,hidden set B,mixed,"found by exploratory testing, unknown to the experimenters",known item(s),
+B06,hidden set B,mixed,"found by exploratory testing, unknown to the experimenters",known item(s),
+B07,hidden set B,mixed,"found by exploratory testing, unknown to the experimenters",known item(s),
+B08,hidden set B,mixed,"found by exploratory testing, unknown to the experimenters",known item(s),
+B09,hidden set B,mixed,"found by exploratory testing, unknown to the experimenters",known item(s),
+B10,hidden set B,mixed,"found by exploratory testing, unknown to the experimenters",known item(s),
+B11,hidden set B,mixed,"found by exploratory testing, unknown to the experimenters",known item(s),
+B12,hidden set B,mixed,"found by exploratory testing, unknown to the experimenters",known item(s),
+B13,hidden set B,mixed,"found by exploratory testing, unknown to the experimenters",known item(s),
+C01,hidden set C,user interface,"found by exploratory testing, unknown to the experimenters",known item(s),
+C02,hidden set C,user interface,"found by exploratory testing, unknown to the experimenters",known item(s),
+C03,hidden set C,user interface,"found by exploratory testing, unknown to the experimenters",known item(s),
+C04,hidden set C,user interface,"found by exploratory testing, unknown to the experimenters",known item(s),
+C05,hidden set C,user interface,"found by exploratory testing, unknown to the experimenters",known item(s),
+C06,hidden set C,user interface,"found by exploratory testing, unknown to the experimenters",known item(s),
+C07,hidden set C,user interface,"found by exploratory testing, unknown to the experimenters",known item(s),
+C08,hidden set C,user interface,"found by exploratory testing, unknown to the experimenters",known item(s),
+C09,hidden set C,user interface,"found by exploratory testing, unknown to the experimenters",known item(s),
+C10,hidden set C,user interface,"found by exploratory testing, unknown to the experimenters",known item(s),
+C11,hidden set C,user interface,"found by exploratory testing, unknown to the experimenters",known item(s),
+C12,hidden set C,user interface,"found by exploratory testing, unknown to the experimenters",known item(s),
+D01,hidden set D,user interface,"found by exploratory testing, unknown to the experimenters",known bug visible only in a browser,
+D02,hidden set D,user interface,"found by exploratory testing, unknown to the experimenters",known bug visible only in a browser,
+D03,hidden set D,user interface,"found by exploratory testing, unknown to the experimenters",known bug visible only in a browser,
+D04,hidden set D,user interface,"found by exploratory testing, unknown to the experimenters",known bug visible only in a browser,
+D05,hidden set D,user interface,"found by exploratory testing, unknown to the experimenters",known bug visible only in a browser,
+D06,hidden set D,user interface,"found by exploratory testing, unknown to the experimenters",known item(s),
+D07,hidden set D,user interface,"found by exploratory testing, unknown to the experimenters",known item(s),
+D08,hidden set D,user interface,"found by exploratory testing, unknown to the experimenters",known bug visible only in a browser,
+D09,hidden set D,user interface,"found by exploratory testing, unknown to the experimenters",known bug visible only in a browser,
+D10,hidden set D,user interface,"found by exploratory testing, unknown to the experimenters",known item(s),
+D11,hidden set D,user interface,"found by exploratory testing, unknown to the experimenters",known bug visible only in a browser,
+D12,hidden set D,user interface,"found by exploratory testing, unknown to the experimenters",known item(s),
+T01,full build,user interface,full build,feature to build,medium
+T02,full build,domain logic,full build,feature to build,medium
+T03,practice (used to tune prompts),small fix,caught by the old process,hidden bug,severe
+T04,practice (used to tune prompts),user interface,caught by the old process,hidden bug,medium
+T05,confirmation,schedule generator,caught by the old process,hidden bug,severe
+T06,confirmation,small fix,caught by the old process,hidden bug,medium
+T07,confirmation,small fix,caught by the old process,hidden bug,medium
+T08,confirmation,small fix,caught by the old process,hidden bug,minor
+T09,confirmation,schedule generator,escaped the old process,hidden bug,severe
+T10,confirmation,small fix,caught by the old process,hidden bug,severe
+T11,confirmation,small fix,escaped the old process,control (no known bug),
+T12,confirmation,small fix,escaped the old process,control (no known bug),
+T13,confirmation,small fix,escaped the old process,control (no known bug),
+T14,practice (used to tune prompts),small fix,escaped the old process,control (no known bug),
+T15,practice (used to tune prompts),small fix,escaped the old process,hidden bug,severe
+T16,practice (used to tune prompts),small fix,escaped the old process,hidden bug,medium
+T17,confirmation,user interface,escaped the old process,hidden bug,medium
+T18,practice (used to tune prompts),user interface,escaped the old process,hidden bug,minor
+T19,confirmation,small fix,escaped the old process,hidden bug,minor
+T20,practice (used to tune prompts),small fix,escaped the old process,hidden bug,severe
+T21,confirmation,small fix,escaped the old process,hidden bug,severe
+T22,confirmation,user interface,escaped the old process,hidden bug,minor
+T23,harder tasks,small fix,escaped the old process,hidden bug,medium
+T24,harder tasks,small fix,escaped the old process,hidden bug,minor
+T25,harder tasks,user interface,escaped the old process,hidden bug,medium
+T26,harder tasks,small fix,escaped the old process,hidden bug,severe
+T27,harder tasks,small fix,caught by the old process,hidden bug,medium
+T28,harder tasks,small fix,escaped the old process,hidden bug,medium
+T29,harder tasks,user interface,caught by the old process,hidden bug,medium
+T30,harder tasks,schedule generator,escaped the old process,hidden bug,severe
+T31,"practice, later stages",user interface,made for practice,hidden bug,
+T32,"practice, later stages",user interface,made for practice,hidden bug,
+T33,"practice, later stages",user interface,made for practice,hidden bug,
+T34,"practice, later stages",user interface,made for practice,hidden bug,
